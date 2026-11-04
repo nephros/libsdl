@@ -14,8 +14,8 @@
 Summary: Simple DirectMedia Layer 3
 Name: SDL3
 # set the macro to avoid OBS revision mangling:
-Version: 3.4.8
-%define sdl_version  3.4.8
+Version: 3.4.14
+%define sdl_version  3.4.14
 Release: 1
 Source: %{name}-%{version}.tar.gz
 URL: http://www.libsdl.org/
