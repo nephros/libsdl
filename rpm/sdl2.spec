@@ -5,7 +5,7 @@
 
 Summary: Simple DirectMedia Layer 2
 Name: SDL2
-Version: 2.30.10
+Version: 2.32.10
 Release: 1
 Source: %{name}-%{version}.tar.gz
 URL: http://www.libsdl.org/
